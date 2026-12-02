@@ -2,7 +2,7 @@ package unidad3;
 
 import java.util.Scanner;
 
-public class main_calculator {
+public class mainCalculator {
     public static void main(String[] args) {
         String funcion;
         Calculator calc = new Calculator();
@@ -15,7 +15,7 @@ public class main_calculator {
             System.out.print("Qué operación quieres hacer? ");
             funcion = sc.nextLine().toLowerCase();
         } while (!funcion.equals("sumar") && !funcion.equals("restar")
-                && !funcion.equals("multplicar") && !funcion.equals("dividir")
+                && !funcion.equals("multiplicar") && !funcion.equals("dividir")
                 && !funcion.equals("potencia"));
         switch (funcion) {
             case "sumar":

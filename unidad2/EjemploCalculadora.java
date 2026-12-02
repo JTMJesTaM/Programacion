@@ -4,8 +4,9 @@ import java.util.Scanner;
 
 public class EjemploCalculadora {
     public static void main(String[] args) {
-        double num1, num2, resultado = 0;
+        double num1 = 0, num2 = 0, resultado = 0;
         int opcion;
+        boolean resultadoreal = true;
         Scanner sc = new Scanner(System.in);
 
         do {
@@ -29,10 +30,14 @@ public class EjemploCalculadora {
                 case 2 -> resultado = num1 - num2;
                 case 3 -> resultado = num1 / num2;
                 case 4 -> resultado = num1 * num2;
-                case 5 -> System.out.println("Adióh");
+                case 5 -> {
+                    System.out.println("Adióh");
+                    resultadoreal = false;
+                }
                 default -> System.out.println("Opción no válida, introduce una opción entre 1 y 5 brou");
             }
-            System.out.println("El resultado de la operación es " + resultado);
+            if (resultadoreal)
+                System.out.println("El resultado de la operación es " + resultado);
         } while (opcion != 5);
         sc.close();
     }
